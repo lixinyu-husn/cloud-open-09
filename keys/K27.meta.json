@@ -1,0 +1,21 @@
+{
+  "key_id": "K27",
+  "generation": 1,
+  "salt": "9308c86b76b870091217bb76b8cea950",
+  "owner_name": "陈",
+  "owner_uid": "e6cd3eea-d77b-4424-b508-0bf006b24474",
+  "base_fp": "8ffe6889989e",
+  "server_repo": "lixinyu-husn/cloud-open-09",
+  "envelope": "keys/K27-gen1.enc",
+  "cron": "26 */2 * * *",
+  "concurrency_group": "eternal-K27",
+  "triad_group": "T09",
+  "triad_role": "C",
+  "peers": [
+    "K25",
+    "K26",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
